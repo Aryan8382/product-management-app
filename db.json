@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "6370",
+      "title": "iphone 17",
+      "price": 119000,
+      "image": "data:image/webp;base64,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",
+      "category": "mobile"
+    },
+    {
+      "id": "b718",
+      "title": "APPLE iphone 17 pro 256 gb",
+      "price": 134000,
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRcOOrtbUtLVjIg9a__X60xB0bsNIj-yos1w5jRyhgcjYkVehwUzvZRLRO1tZidARTpFrFM6OUjEronjMhEbDQsTmgLGXH_x_B8IOLctO1_Bk2OfMm50UGd4xBiPBCwXrHiVnHzBXE&usqp=CAc",
+      "category": "mobile"
+    },
+    {
+      "id": "0d05",
+      "title": "APPLE 20w charger",
+      "price": 1500000,
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTK8CjZpZWh1JCB0prN42fo00mPnKjb7Kdjii7YlQT_EJWgLx_iB8U3hk0H-SQF8Fz-ThgaSviCBYzFFF6MRKUeswKudZD1Kf6L0M3MdLb24AAVn8hbKAC-ug",
+      "category": "Electronics"
+    },
+    {
+      "id": "61c8",
+      "title": "Dolore consectetur q",
+      "price": 93,
+      "image": "Voluptate quasi et a",
+      "category": "Ad ipsum soluta ten"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Books"
+    },
+    {
+      "id": "3",
+      "name": "Clothing"
+    },
+    {
+      "id": "1e0f",
+      "name": "Doloremque esse cill"
+    },
+    {
+      "id": "b25a",
+      "name": "mobile"
+    },
+    {
+      "id": "87dd",
+      "name": "Ad ipsum soluta ten"
+    }
+  ]
+}
